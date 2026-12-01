@@ -1,0 +1,104 @@
+﻿/* ==========================================================================
+   Typography & Font Faces (Swiss Editorial & Monospace)
+   ========================================================================== */
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@300;400;500;600;700&display=swap');
+
+/* ==========================================================================
+   CSS Custom Properties & Color Theming Engine
+   ========================================================================== */
+:root {
+  /* Default Light Swiss Editorial Theme */
+  --bg: #F4F4F0;
+  --text: #1A1B1E;
+  --accent: #FF4D00;
+  --accent-rgb: 255, 77, 0;
+  --muted: #707070;
+  --border: #D8D8D4;
+  --card-bg: #EAEAE6;
+  --hud-bg: rgba(234, 234, 230, 0.85);
+  
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+  
+  --grid-line: rgba(0, 0, 0, 0.05);
+  --header-bg: rgba(244, 244, 240, 0.88);
+}
+
+[data-theme="cyber-neon"] {
+  --bg: #0C0D10;
+  --text: #F3F4F6;
+  --accent: #FF5500;
+  --accent-rgb: 255, 85, 0;
+  --muted: #9CA3AF;
+  --border: #26282E;
+  --card-bg: #14161B;
+  --hud-bg: rgba(20, 22, 27, 0.85);
+  --grid-line: rgba(255, 255, 255, 0.035);
+  --header-bg: rgba(12, 13, 16, 0.88);
+}
+
+[data-theme="deep-obsidian"] {
+  --bg: #0A0F14;
+  --text: #E5EFF5;
+  --accent: #00E5FF;
+  --accent-rgb: 0, 229, 255;
+  --muted: #7C98AA;
+  --border: #162430;
+  --card-bg: #0F1A24;
+  --hud-bg: rgba(15, 26, 36, 0.85);
+  --grid-line: rgba(0, 229, 255, 0.03);
+  --header-bg: rgba(10, 15, 20, 0.88);
+}
+
+[data-theme="solar-amber"] {
+  --bg: #0E0D0A;
+  --text: #F8F5E9;
+  --accent: #FFB703;
+  --accent-rgb: 255, 183, 3;
+  --muted: #A39D87;
+  --border: #2A2518;
+  --card-bg: #18150D;
+  --hud-bg: rgba(24, 21, 13, 0.85);
+  --grid-line: rgba(255, 183, 3, 0.035);
+  --header-bg: rgba(14, 13, 10, 0.88);
+}
+
+[data-theme="matrix-emerald"] {
+  --bg: #080E09;
+  --text: #E8F5E9;
+  --accent: #00E676;
+  --accent-rgb: 0, 230, 118;
+  --muted: #7FA384;
+  --border: #142918;
+  --card-bg: #0D1D10;
+  --hud-bg: rgba(13, 29, 16, 0.85);
+  --grid-line: rgba(0, 230, 118, 0.035);
+  --header-bg: rgba(8, 14, 9, 0.88);
+}
+
+[data-theme="aurora-flow"] {
+  --bg: #0D0B14;
+  --text: #F1EEF8;
+  --accent: #B388FF;
+  --accent-rgb: 179, 136, 255;
+  --muted: #958CA8;
+  --border: #262038;
+  --card-bg: #161324;
+  --hud-bg: rgba(22, 19, 36, 0.85);
+  --grid-line: rgba(179, 136, 255, 0.035);
+  --header-bg: rgba(13, 11, 20, 0.88);
+}
+
+[data-theme="light"] {
+  --bg: #F4F4F0;
+  --text: #1A1B1E;
+  --accent: #FF4D00;
+  --accent-rgb: 255, 77, 0;
+  --muted: #707070;
+  --border: #D8D8D4;
+  --card-bg: #EAEAE6;
+  --hud-bg: rgba(234, 234, 230, 0.85);
+  --grid-line: rgba(0, 0, 0, 0.05);
+  --header-bg: rgba(244, 244, 240, 0.88);
+}
+

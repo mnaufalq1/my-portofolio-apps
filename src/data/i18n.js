@@ -4,12 +4,6 @@
  * ==========================================================================
  */
 
-import pictureFinance from "./assets/images/Picture1.png";
-import pictureConverter from "./assets/images/Picture2.jpg";
-import pictureWeather from "./assets/images/Picture3.png";
-import pictureLinknest from "./assets/images/Picture4.png";
-import pictureInvoger from "./assets/images/Picture5.png";
-
 export const I18N_DATA = {
   id: {
     // Navigation
@@ -55,55 +49,36 @@ export const I18N_DATA = {
     // Portfolio Section
     portfolioSectionNum: "02 / ARSIP",
     portfolioSectionTitle: "KARYA PROYEK SPASIAL & DIGITAL PILIHAN",
+    portfolioManageBtn: "KELOLA KARYA",
+    portfolioEmpty: "Belum ada karya portofolio. Klik 'Kelola Karya' untuk menambahkan.",
     projectLinkText: "SUMBER KODE",
-    
-    projects: [
-      {
-        id: 1,
-        title: "MANAJEMEN KEUANGAN PERSONAL",
-        category: "Digital / Aplikasi",
-        description: "Aplikasi berbasis web yang dirancang sederhana untuk membantu individu dalam mengelola keuangan pribadi.",
-        image: pictureFinance,
-        link: "https://github.com/mnaufalq1/money_dashboard",
-        year: "2026"
-      },
-      {
-        id: 2,
-        title: "KONVERTER VIDEO",
-        category: "Digital / Aplikasi",
-        description: "Aplikasi berbasis web yang dirancang sederhana untuk membantu individu dalam mengonversi video ke format lain.",
-        image: pictureConverter,
-        link: "https://github.com/mnaufalq1/converter-video-apps",
-        year: "2026"
-      },
-      {
-        id: 3,
-        title: "WEATHER APPS",
-        category: "Digital / UI UX",
-        description: "Aplikasi berbasis web yang dirancang sederhana untuk membantu individu mengecek cuaca di kota tertentu dengan antarmuka yang bersih dan fitur yang kompleks.",
-        image: pictureWeather,
-        link: "https://github.com/mnaufalq1/weather-apps",
-        year: "2026"
-      },
-      {
-        id: 4,
-        title: "LINKNEST: MANAJEMEN BOOKMARK",
-        category: "Digital / UI UX",
-        description: "Sebuah aplikasi berbasis web yang dirancang sederhana untuk membantu individu melacak, mengatur, dan mengelola bookmark dengan antarmuka yang bersih dan fitur yang kompleks.",
-        image: pictureLinknest,
-        link: "https://github.com/mnaufalq1/linknest-bookmark-manager",
-        year: "2026"
-      },
-      {
-        id: 5,
-        title: "INVOGER INVOICE MANAGER",
-        category: "Digital / Aplikasi",
-        description: "Sebuah aplikasi berbasis web yang dirancang sederhana untuk membantu mengatur, dan mengelola invoice pembelian dengan sistem yang tersusun jelas dan fitur yang membantu.",
-        image: pictureInvoger,
-        link: "https://github.com/mnaufalq1/invoger-invoice-manager",
-        year: "2026"
-      },
-    ],
+    projectLiveText: "KUNJUNGI WEB",
+
+    // Portfolio Visual Editor
+    editorTitle: "PENGELOLA KARTU PORTOFOLIO",
+    editorSubtitle: "Tambah, ubah, atau atur urutan card tanpa menyentuh file kode.",
+    editorAddNew: "+ TAMBAH KARYA",
+    editorExportJson: "EXPORT JSON",
+    editorImportJson: "IMPORT JSON",
+    editorResetDefault: "RESET DEFAULT",
+    editorFormAddTitle: "TAMBAH KARYA BARU",
+    editorFormEditTitle: "EDIT KARYA",
+    editorLabelTitleId: "JUDUL (INDONESIA)",
+    editorLabelTitleEn: "JUDUL (ENGLISH)",
+    editorLabelCatId: "KATEGORI (INDONESIA)",
+    editorLabelCatEn: "KATEGORI (ENGLISH)",
+    editorLabelDescId: "DESKRIPSI (INDONESIA)",
+    editorLabelDescEn: "DESKRIPSI (ENGLISH)",
+    editorLabelYear: "TAHUN",
+    editorLabelLink: "TAUTAN PROYEK / REPO",
+    editorLabelWebsite: "TAUTAN WEBSITE PROYEK (OPSIONAL)",
+    editorLabelImage: "GAMBAR (URL / PATH ATAU UNGGAH)",
+    editorUploadBtn: "PILIH GAMBAR",
+    editorSaveBtn: "SIMPAN KARYA",
+    editorCancelBtn: "BATAL",
+    editorLocalBadge: "PERUBAHAN LOKAL AKTIF",
+    editorConfirmDelete: "Hapus card karya ini?",
+    editorConfirmReset: "Kembalikan semua card ke data bawaan projects.json?",
 
     // Contact Section
     contactSectionNum: "03 / KORESPONDENSI",
@@ -119,7 +94,7 @@ export const I18N_DATA = {
     formMsgLabel: "ISI PESAN KORESPONDENSI",
     formMsgPlaceholder: "Tulis rencana pesan atau proyek Anda di sini...",
     formSubmitBtn: "KIRIM PESAN",
-    
+
     // Notification & Dialogs
     notifSuccessTitle: "PESAN DITERIMA",
     notifSuccessDesc: "Pesan telah disiapkan. Klik tombol di bawah untuk membukanya di klien email Anda.",
@@ -198,55 +173,36 @@ export const I18N_DATA = {
     // Portfolio Section
     portfolioSectionNum: "02 / ARCHIVE",
     portfolioSectionTitle: "SELECTED SPATIAL & DIGITAL WORKS",
+    portfolioManageBtn: "MANAGE WORKS",
+    portfolioEmpty: "No portfolio works yet. Click 'Manage Works' to add one.",
     projectLinkText: "SOURCE CODE",
-    
-    projects: [
-      {
-        id: 1,
-        title: "PERSONAL FINANCE MANAGEMENT",
-        category: "Digital / Application",
-        description: "A streamlined web application designed to help individuals track, organize, and manage personal expenses and financial habits.",
-        image: pictureFinance,
-        link: "https://github.com/mnaufalq1/money_dashboard",
-        year: "2026"
-      },
-      {
-        id: 2,
-        title: "VIDEO CONVERTER APPS",
-        category: "Digital / Application",
-        description: "A web apps designed to help individuals convert videos to other formats with a clean and user-friendly interface.",
-        image: pictureConverter,
-        link: "https://github.com/mnaufalq1/converter-video-apps",
-        year: "2026"
-      },
-      {
-        id: 3,
-        title: "WEATHER APPS",
-        category: "Digital / UI UX",
-        description: "A web apps designed to help individuals check the weather in a specific city with a clean interface and complex feature.",
-        image: pictureWeather,
-        link: "https://github.com/mnaufalq1/weather-apps",
-        year: "2026"
-      },
-      {
-        id: 4,
-        title: "LINKNEST: BOOKMARK MANAGER",
-        category: "Digital / UI UX",
-        description: "A streamline web application designed to help individuals track, organize, and manage their bookmarks with a clean interface and complex feature.",
-        image: pictureLinknest,
-        link: "https://github.com/mnaufalq1/linknest-bookmark-manager",
-        year: "2026"
-      },
-      {
-        id: 5,
-        title: "INVOGER INVOICE MANAGER",
-        category: "Digital / Application",
-        description: "A web-based application designed simply to help organize and manage purchase invoices with a clearly structured system and helpful features.",
-        image: pictureInvoger,
-        link: "https://github.com/mnaufalq1/invoger-invoice-manager",
-        year: "2026",
-      }
-    ],
+    projectLiveText: "LIVE WEBSITE",
+
+    // Portfolio Visual Editor
+    editorTitle: "PORTFOLIO CARD MANAGER",
+    editorSubtitle: "Add, edit, or reorder project cards without editing code files.",
+    editorAddNew: "+ ADD WORK",
+    editorExportJson: "EXPORT JSON",
+    editorImportJson: "IMPORT JSON",
+    editorResetDefault: "RESET DEFAULT",
+    editorFormAddTitle: "ADD NEW WORK",
+    editorFormEditTitle: "EDIT WORK",
+    editorLabelTitleId: "TITLE (INDONESIAN)",
+    editorLabelTitleEn: "TITLE (ENGLISH)",
+    editorLabelCatId: "CATEGORY (INDONESIAN)",
+    editorLabelCatEn: "CATEGORY (ENGLISH)",
+    editorLabelDescId: "DESCRIPTION (INDONESIAN)",
+    editorLabelDescEn: "DESCRIPTION (ENGLISH)",
+    editorLabelYear: "YEAR",
+    editorLabelLink: "PROJECT / REPO LINK",
+    editorLabelWebsite: "PROJECT WEBSITE URL (OPTIONAL)",
+    editorLabelImage: "IMAGE (URL / PATH OR UPLOAD)",
+    editorUploadBtn: "CHOOSE IMAGE",
+    editorSaveBtn: "SAVE WORK",
+    editorCancelBtn: "CANCEL",
+    editorLocalBadge: "LOCAL EDITS ACTIVE",
+    editorConfirmDelete: "Delete this project card?",
+    editorConfirmReset: "Restore all cards from default projects.json?",
 
     // Contact Section
     contactSectionNum: "03 / CORRESPONDENCE",
@@ -262,7 +218,7 @@ export const I18N_DATA = {
     formMsgLabel: "CORRESPONDENCE MESSAGE",
     formMsgPlaceholder: "Describe your project or message here...",
     formSubmitBtn: "SEND MESSAGE",
-    
+
     // Notification & Dialogs
     notifSuccessTitle: "MESSAGE PREPARED",
     notifSuccessDesc: "Your message has been formatted. Click the button below to launch your email client.",
@@ -297,3 +253,4 @@ export const I18N_DATA = {
     cmdHintClose: "Close"
   }
 };
+

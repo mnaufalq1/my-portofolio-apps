@@ -28,7 +28,7 @@
     />
     <meta
       property="og:image"
-      content="https://muhammad-naufal.netlify.app/src/assets/images/profile_potrait.png"
+      content="https://muhammad-naufal.netlify.app/images/profile_portrait.png"
     />
 
     <!-- Twitter -->
@@ -47,19 +47,15 @@
     />
     <meta
       property="twitter:image"
-      content="https://muhammad-naufal.netlify.app/src/assets/images/profile_potrait.png"
+      content="https://muhammad-naufal.netlify.app/images/profile_portrait.png"
     />
 
     <title>
       Portofolio Muhammad Naufal | Junior Fullstack Developer & Muslim
       Programmer
     </title>
-    <link
-      rel="icon"
-      type="image/x-icon"
-      href="/src/assets/images/mn_icons.ico"
-    />
-    <link rel="stylesheet" href="/src/style.css" />
+    <link rel="icon" type="image/x-icon" href="/images/mn_icons.ico" />
+    <link rel="stylesheet" href="/src/styles/main.css" />
   </head>
   <body>
     <!-- Custom High-Performance Cursor Elements -->
@@ -81,14 +77,14 @@
       <div class="nav-container">
         <a href="#home" class="logo-container" id="logo-link">
           <div class="logo-dot"></div>
-          <span class="logo-text" id="nav-logo-text">MUHAMMAD NAUFAL</span>
+          <span class="logo-text" id="nav-logo-text" data-i18n="navLogo">MUHAMMAD NAUFAL</span>
         </a>
         <nav>
           <ul class="nav-menu">
-            <li><a href="#home" id="nav-item-home">BERANDA</a></li>
-            <li><a href="#skills" id="nav-item-skills">KEAHLIAN</a></li>
-            <li><a href="#portfolio" id="nav-item-portfolio">KARYA</a></li>
-            <li><a href="#contact" id="nav-item-contact">KONTAK</a></li>
+            <li><a href="#home" id="nav-item-home" data-i18n="navHome">BERANDA</a></li>
+            <li><a href="#skills" id="nav-item-skills" data-i18n="navSkills">KEAHLIAN</a></li>
+            <li><a href="#portfolio" id="nav-item-portfolio" data-i18n="navPortfolio">KARYA</a></li>
+            <li><a href="#contact" id="nav-item-contact" data-i18n="navContact">KONTAK</a></li>
 
             <!-- Command Palette Trigger Button -->
             <li>
@@ -122,9 +118,7 @@
                 role="group"
                 aria-label="Pilih Bahasa"
               >
-                <span class="lang-btn active" id="lang-btn-id" data-lang="id"
-                  >ID</span
-                >
+                <span class="lang-btn active" id="lang-btn-id" data-lang="id">ID</span>
                 <span style="opacity: 0.3; margin: 0 2px">/</span>
                 <span class="lang-btn" id="lang-btn-en" data-lang="en">EN</span>
               </div>
@@ -151,23 +145,22 @@
       <!-- Section 1: Hero / Introduction -->
       <section class="hero-grid" id="home">
         <div class="hero-content scroll-reveal" id="hero-info-panel">
-          <span class="hero-subtitle mono" id="hero-role-label"
-            >JUNIOR FULLSTACK DEVELOPER</span
-          >
-          <h1 class="hero-title" id="hero-main-heading">
+          <span class="hero-subtitle mono" id="hero-role-label" data-i18n="heroSubtitle">
+            JUNIOR FULLSTACK DEVELOPER
+          </span>
+          <h1 class="hero-title" id="hero-main-heading" data-i18n-html="heroHeading">
             DEVELOPING CUSTOM<br />
             WEB APPLICATIONS &<br />
             MUSLIM PROGRAMMER
           </h1>
-          <p class="hero-description" id="hero-paragraph-text">
+          <p class="hero-description" id="hero-paragraph-text" data-i18n="heroDescription">
             Membangun aplikasi web end-to-end dengan arsitektur modern, RESTful
             API yang andal, manajemen basis data, performa tinggi, dan antarmuka
             responsif yang efisien.
           </p>
           <div class="hero-cta" id="hero-actions">
-            <!-- Download CV actually compiles & bundles a local HTML resume directly from javascript memory -->
             <button class="btn" id="download-cv-btn">
-              <span id="btn-download-cv-label">UNDUH CV</span>
+              <span id="btn-download-cv-label" data-i18n="heroDownloadCv">UNDUH CV</span>
               <svg
                 width="16"
                 height="16"
@@ -188,8 +181,10 @@
               href="#contact"
               class="btn btn-secondary"
               id="contact-redirect-btn"
-              >HUBUNGI SAYA</a
+              data-i18n="heroContactMe"
             >
+              HUBUNGI SAYA
+            </a>
           </div>
         </div>
 
@@ -201,7 +196,7 @@
           <div class="hero-image-outline"></div>
           <div class="hero-image-box">
             <img
-              src="/src/assets/images/profile.png"
+              src="/images/profile.png"
               alt="Potret Kreatif"
               id="hero-profile-avatar"
             />
@@ -212,86 +207,60 @@
       <!-- Section 2: Skills / Expertise -->
       <section id="skills">
         <div class="section-header scroll-reveal" id="skills-header">
-          <span class="section-num mono" id="skills-section-num"
-            >01 / KEAHLIAN</span
-          >
-          <h2 class="section-title" id="skills-section-title">
+          <span class="section-num mono" id="skills-section-num" data-i18n="skillsSectionNum">
+            01 / KEAHLIAN
+          </span>
+          <h2 class="section-title" id="skills-section-title" data-i18n="skillsSectionTitle">
             KEAHLIAN & STUDI KEILMUAN
           </h2>
         </div>
         <div class="skills-grid" id="capabilities-cards-container">
-          <!-- Skill 1 -->
-          <div
-            class="skill-card scroll-reveal reveal-delay-1"
-            id="skill-design"
-          >
-            <span class="skill-num mono" id="skill-1-num">01</span>
-            <h3 class="skill-title" id="skill-1-title">AKIDAH & TAUHID</h3>
-            <p class="skill-description" id="skill-1-desc">
+          <div class="skill-card scroll-reveal reveal-delay-1" id="skill-design">
+            <span class="skill-num mono" id="skill-1-num" data-i18n="skill1Num">01</span>
+            <h3 class="skill-title" id="skill-1-title" data-i18n="skill1Title">AKIDAH & TAUHID</h3>
+            <p class="skill-description" id="skill-1-desc" data-i18n="skill1Desc">
               Pemahaman komprehensif mengenai tauhid, rukun iman, pemurnian
               keyakinan, serta prinsip-prinsip dasar teologi Islam berlandaskan
               Al-Qur'an dan As-Sunnah.
             </p>
             <div class="skill-tags">
-              <span class="skill-tag mono" id="skill-1-tag-1"
-                >Tauhid & Rukun Iman</span
-              >
-              <span class="skill-tag mono" id="skill-1-tag-2">Ushuluddin</span>
-              <span class="skill-tag mono" id="skill-1-tag-3"
-                >Tazkiyatun Nafs</span
-              >
+              <span class="skill-tag mono" id="skill-1-tag-1" data-i18n="skill1Tag1">Tauhid & Rukun Iman</span>
+              <span class="skill-tag mono" id="skill-1-tag-2" data-i18n="skill1Tag2">Ushuluddin</span>
+              <span class="skill-tag mono" id="skill-1-tag-3" data-i18n="skill1Tag3">Aqidah & Manhaj</span>
             </div>
           </div>
-          <!-- Skill 2 -->
-          <div
-            class="skill-card scroll-reveal reveal-delay-2"
-            id="skill-engineering"
-          >
-            <span class="skill-num mono" id="skill-2-num">02</span>
-            <h3 class="skill-title" id="skill-2-title">
+
+          <div class="skill-card scroll-reveal reveal-delay-2" id="skill-engineering">
+            <span class="skill-num mono" id="skill-2-num" data-i18n="skill2Num">02</span>
+            <h3 class="skill-title" id="skill-2-title" data-i18n="skill2Title">
               PEMROGRAMAN WEB FULLSTACK
             </h3>
-            <p class="skill-description" id="skill-2-desc">
+            <p class="skill-description" id="skill-2-desc" data-i18n="skill2Desc">
               Membangun aplikasi web end-to-end dengan arsitektur modern,
               RESTful API yang andal, manajemen basis data, performa tinggi, dan
               antarmuka responsif yang efisien.
             </p>
             <div class="skill-tags">
-              <span class="skill-tag mono" id="skill-2-tag-1"
-                >TypeScript / React</span
-              >
-              <span class="skill-tag mono" id="skill-2-tag-2"
-                >Node.js / Express</span
-              >
-              <span class="skill-tag mono" id="skill-2-tag-3"
-                >Database & REST API</span
-              >
+              <span class="skill-tag mono" id="skill-2-tag-1" data-i18n="skill2Tag1">TypeScript / React</span>
+              <span class="skill-tag mono" id="skill-2-tag-2" data-i18n="skill2Tag2">Node.js / Express</span>
+              <span class="skill-tag mono" id="skill-2-tag-3" data-i18n="skill2Tag3">Database & REST API</span>
             </div>
           </div>
-          <!-- Skill 3 -->
-          <div
-            class="skill-card scroll-reveal reveal-delay-3"
-            id="skill-assets"
-          >
-            <span class="skill-num mono" id="skill-3-num">03</span>
-            <h3 class="skill-title" id="skill-3-title">
+
+          <div class="skill-card scroll-reveal reveal-delay-3" id="skill-assets">
+            <span class="skill-num mono" id="skill-3-num" data-i18n="skill3Num">03</span>
+            <h3 class="skill-title" id="skill-3-title" data-i18n="skill3Title">
               SEJARAH PERADABAN ISLAM
             </h3>
-            <p class="skill-description" id="skill-3-desc">
+            <p class="skill-description" id="skill-3-desc" data-i18n="skill3Desc">
               Pengetahuan mendalam seputar Sirah Nabawiyah, era Khulafaur
               Rasyidin, dinasti kekhalifahan Islam, serta kontribusi keilmuan
               peradaban Islam bagi dunia.
             </p>
             <div class="skill-tags">
-              <span class="skill-tag mono" id="skill-3-tag-1"
-                >Sirah Nabawiyah</span
-              >
-              <span class="skill-tag mono" id="skill-3-tag-2"
-                >Khulafaur Rasyidin</span
-              >
-              <span class="skill-tag mono" id="skill-3-tag-3"
-                >Tarikh Islam</span
-              >
+              <span class="skill-tag mono" id="skill-3-tag-1" data-i18n="skill3Tag1">Sirah Nabawiyah</span>
+              <span class="skill-tag mono" id="skill-3-tag-2" data-i18n="skill3Tag2">Khulafaur Rasyidin</span>
+              <span class="skill-tag mono" id="skill-3-tag-3" data-i18n="skill3Tag3">Tarikh Islam</span>
             </div>
           </div>
         </div>
@@ -299,59 +268,60 @@
 
       <!-- Section 3: Portfolio / Selected Works -->
       <section id="portfolio">
-        <div class="section-header scroll-reveal" id="portfolio-header">
-          <span class="section-num mono" id="portfolio-section-num"
-            >02 / ARSIP</span
-          >
-          <h2 class="section-title" id="portfolio-section-title">
-            KARYA PROYEK SPASIAL & DIGITAL PILIHAN
-          </h2>
+        <div class="section-header section-header-row scroll-reveal" id="portfolio-header">
+          <div>
+            <span class="section-num mono" id="portfolio-section-num" data-i18n="portfolioSectionNum">
+              02 / ARSIP
+            </span>
+            <h2 class="section-title" id="portfolio-section-title" data-i18n="portfolioSectionTitle">
+              KARYA PROYEK SPASIAL & DIGITAL PILIHAN
+            </h2>
+          </div>
+          <button type="button" class="manage-works-btn" id="manage-works-btn">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M12 20h9" />
+              <path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z" />
+            </svg>
+            <span data-i18n="portfolioManageBtn">KELOLA KARYA</span>
+          </button>
         </div>
-        <!-- Projects Bento Grid - Loaded dynamically from script.js array -->
-        <div class="portfolio-grid" id="portfolio-grid">
-          <!-- Dynamically populated in script.js -->
-        </div>
+
+        <!-- Projects Bento Grid - Populated from projectsStore.js -->
+        <div class="portfolio-grid" id="portfolio-grid"></div>
       </section>
 
       <!-- Section 4: Contact / Correspondence -->
       <section id="contact">
         <div class="section-header scroll-reveal" id="contact-header">
-          <span class="section-num mono" id="contact-section-num"
-            >03 / KORESPONDENSI</span
-          >
-          <h2 class="section-title" id="contact-section-title">
+          <span class="section-num mono" id="contact-section-num" data-i18n="contactSectionNum">
+            03 / KORESPONDENSI
+          </span>
+          <h2 class="section-title" id="contact-section-title" data-i18n="contactSectionTitle">
             KIRIM PESAN LANGSUNG
           </h2>
         </div>
         <div class="contact-grid" id="contact-details-grid">
-          <div
-            class="contact-info scroll-reveal reveal-side-left"
-            id="contact-metadata-panel"
-          >
-            <p class="contact-statement" id="contact-statement-text">
+          <div class="contact-info scroll-reveal reveal-side-left" id="contact-metadata-panel">
+            <p class="contact-statement" id="contact-statement-text" data-i18n="contactStatement">
               MEMILIKI IDE DESAIN ATAU EKSPERIMEN SISTEM DIGITAL? KIRIM PESAN
               UNTUK MEMBAHAS KECOCOKAN PROYEK.
             </p>
             <div class="contact-channels">
               <div class="contact-channel-item">
-                <span class="channel-label" id="channel-email-label"
-                  >SURAT ELEKTRONIK (EMAIL)</span
-                >
-                <a
-                  href="mailto:mnaufalq1@gmail.com"
-                  class="channel-value"
-                  id="email-link"
-                  >mnaufalq1@gmail.com</a
-                >
+                <span class="channel-label" id="channel-email-label" data-i18n="channelEmailLabel">
+                  SURAT ELEKTRONIK (EMAIL)
+                </span>
+                <a href="mailto:mnaufalq1@gmail.com" class="channel-value" id="email-link">
+                  mnaufalq1@gmail.com
+                </a>
               </div>
               <div class="contact-channel-item">
-                <span class="channel-label" id="channel-loc-label">LOKASI</span>
-                <span
-                  class="channel-value"
-                  style="cursor: default"
-                  id="location-label"
-                  >Yogyakarta, Indonesia</span
-                >
+                <span class="channel-label" id="channel-loc-label" data-i18n="channelLocationLabel">
+                  LOKASI
+                </span>
+                <span class="channel-value" style="cursor: default" id="location-label" data-i18n="locationValue">
+                  Yogyakarta, Indonesia
+                </span>
               </div>
             </div>
             <div class="social-links" id="social-media-links">
@@ -363,19 +333,8 @@
                 aria-label="Portal GitHub"
                 id="github-icon-btn"
               >
-                <svg
-                  width="20"
-                  height="20"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="2"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                >
-                  <path
-                    d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"
-                  />
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4" />
                   <path d="M9 18c-4.51 2-5-2-7-2" />
                 </svg>
               </a>
@@ -387,19 +346,8 @@
                 aria-label="Portal LinkedIn"
                 id="linkedin-icon-btn"
               >
-                <svg
-                  width="20"
-                  height="20"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="2"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                >
-                  <path
-                    d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"
-                  />
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
                   <rect width="4" height="12" x="2" y="9" />
                   <circle cx="4" cy="4" r="2" />
                 </svg>
@@ -407,63 +355,38 @@
             </div>
           </div>
 
-          <!-- Pure Interactive Form -->
-          <form
-            class="contact-form scroll-reveal reveal-side-right"
-            id="contact-form"
-          >
-            <!-- Successful submitting swaps view opacity to show this block -->
+          <form class="contact-form scroll-reveal reveal-side-right" id="contact-form">
             <div class="form-notification" id="form-success-notification">
               <div class="notification-icon-container">
-                <svg
-                  width="32"
-                  height="32"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="2"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                >
+                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                   <polyline points="20 6 9 17 4 12" />
                 </svg>
               </div>
-              <h3 class="notification-title" id="notif-title-status">
+              <h3 class="notification-title" id="notif-title-status" data-i18n="notifSuccessTitle">
                 PESAN DITERIMA
               </h3>
-              <p class="notification-desc" id="success-notification-desc">
+              <p class="notification-desc" id="success-notification-desc" data-i18n="notifSuccessDesc">
                 Pesan telah disiapkan. Klik tombol di bawah untuk membukanya di
                 klien email Anda.
               </p>
-              <div
-                style="
-                  display: flex;
-                  flex-direction: column;
-                  gap: 0.75rem;
-                  width: 100%;
-                  max-width: 280px;
-                  margin-top: 1rem;
-                "
-              >
+              <div style="display: flex; flex-direction: column; gap: 0.75rem; width: 100%; max-width: 280px; margin-top: 1rem;">
                 <a
                   href="#"
                   id="manual-mailto-btn"
                   target="_blank"
                   rel="noopener noreferrer"
                   class="btn btn-primary"
-                  style="
-                    text-align: center;
-                    display: block;
-                    text-decoration: none;
-                    width: 100%;
-                  "
-                  >BUKA EMAIL</a
+                  style="text-align: center; display: block; text-decoration: none; width: 100%;"
+                  data-i18n="notifOpenEmail"
                 >
+                  BUKA EMAIL
+                </a>
                 <button
                   type="button"
                   id="copy-email-btn"
                   class="btn btn-secondary"
                   style="width: 100%; cursor: pointer"
+                  data-i18n="notifCopyEmail"
                 >
                   SALIN ALAMAT EMAIL
                 </button>
@@ -471,14 +394,8 @@
                   type="button"
                   class="btn"
                   id="close-notification"
-                  style="
-                    width: 100%;
-                    border-color: transparent;
-                    background: transparent;
-                    color: var(--muted);
-                    cursor: pointer;
-                    padding: 0.5rem 0;
-                  "
+                  style="width: 100%; border-color: transparent; background: transparent; color: var(--muted); cursor: pointer; padding: 0.5rem 0;"
+                  data-i18n="notifBack"
                 >
                   KEMBALI
                 </button>
@@ -486,46 +403,44 @@
             </div>
 
             <div class="form-group">
-              <label for="form-name" class="form-label" id="form-name-label"
-                >NAMA LENGKAP</label
-              >
+              <label for="form-name" class="form-label" id="form-name-label" data-i18n="formNameLabel">
+                NAMA LENGKAP
+              </label>
               <input
                 type="text"
                 id="form-name"
                 class="form-input"
                 placeholder="misal: Josef Müller"
+                data-i18n-placeholder="formNamePlaceholder"
                 required
               />
             </div>
             <div class="form-group">
-              <label for="form-email" class="form-label" id="form-email-label"
-                >ALAMAT EMAIL</label
-              >
+              <label for="form-email" class="form-label" id="form-email-label" data-i18n="formEmailLabel">
+                ALAMAT EMAIL
+              </label>
               <input
                 type="email"
                 id="form-email"
                 class="form-input"
                 placeholder="misal: josef@muller.ch"
+                data-i18n-placeholder="formEmailPlaceholder"
                 required
               />
             </div>
             <div class="form-group">
-              <label for="form-message" class="form-label" id="form-msg-label"
-                >ISI PESAN KORESPONDENSI</label
-              >
+              <label for="form-message" class="form-label" id="form-msg-label" data-i18n="formMsgLabel">
+                ISI PESAN KORESPONDENSI
+              </label>
               <textarea
                 id="form-message"
                 class="form-input"
                 placeholder="Tulis rencana pesan atau proyek Anda di sini..."
+                data-i18n-placeholder="formMsgPlaceholder"
                 required
               ></textarea>
             </div>
-            <button
-              type="submit"
-              class="btn"
-              style="width: 100%"
-              id="form-submit-btn"
-            >
+            <button type="submit" class="btn" style="width: 100%" id="form-submit-btn" data-i18n="formSubmitBtn">
               KIRIM PESAN
             </button>
           </form>
@@ -536,39 +451,26 @@
     <!-- Floating Generative Background & Mode HUD Controller -->
     <div class="bg-hud-container" id="bg-hud-container">
       <div class="bg-hud-menu" id="bg-hud-menu">
-        <div class="bg-hud-menu-header mono" id="bg-hud-menu-header">
-          MODE LATAR BELAKANG
+        <div class="bg-hud-menu-header mono" id="bg-hud-menu-header" data-i18n="bgHudTitle">
+          LATAR BELAKANG GENERATIF
         </div>
         <button class="bg-hud-menu-item active" data-bg-mode="quantum">
-          <span
-            ><span class="bg-hud-menu-item-icon"></span> Quantum
-            Constellation</span
-          >
+          <span><span class="bg-hud-menu-item-icon"></span> Quantum Constellation</span>
         </button>
         <button class="bg-hud-menu-item" data-bg-mode="hyperspace">
-          <span
-            ><span class="bg-hud-menu-item-icon"></span> Hyperspace Warp</span
-          >
+          <span><span class="bg-hud-menu-item-icon"></span> Hyperspace Warp</span>
         </button>
         <button class="bg-hud-menu-item" data-bg-mode="swarm">
-          <span
-            ><span class="bg-hud-menu-item-icon"></span> Gravitational
-            Swarm</span
-          >
+          <span><span class="bg-hud-menu-item-icon"></span> Gravitational Swarm</span>
         </button>
         <button class="bg-hud-menu-item" data-bg-mode="matrix">
           <span><span class="bg-hud-menu-item-icon"></span> Cyber Matrix</span>
         </button>
         <button class="bg-hud-menu-item" data-bg-mode="sine">
-          <span
-            ><span class="bg-hud-menu-item-icon"></span> Harmonic Sine
-            Waves</span
-          >
+          <span><span class="bg-hud-menu-item-icon"></span> Harmonic Sine Waves</span>
         </button>
         <button class="bg-hud-menu-item" data-bg-mode="off">
-          <span
-            ><span class="bg-hud-menu-item-icon"></span> Grid Statis (Off)</span
-          >
+          <span><span class="bg-hud-menu-item-icon"></span> Grid Statis (Off)</span>
         </button>
       </div>
 
@@ -589,16 +491,7 @@
           aria-label="Mode berikutnya"
           title="Beralih ke mode berikutnya"
         >
-          <svg
-            width="14"
-            height="14"
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="2"
-            stroke-linecap="round"
-            stroke-linejoin="round"
-          >
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
             <polyline points="9 18 15 12 9 6" />
           </svg>
         </button>
@@ -615,15 +508,7 @@
     >
       <div class="cmd-palette-window">
         <div class="cmd-search-box">
-          <svg
-            class="cmd-search-icon"
-            width="18"
-            height="18"
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="2"
-          >
+          <svg class="cmd-search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
             <circle cx="11" cy="11" r="8" />
             <path d="m21 21-4.3-4.3" />
           </svg>
@@ -632,36 +517,144 @@
             class="cmd-search-input"
             id="command-palette-input"
             placeholder="Ketik perintah atau cari bagian (contoh: tema, karya, kontak)..."
+            data-i18n-placeholder="cmdPlaceholder"
             autocomplete="off"
             spellcheck="false"
           />
-          <button
-            type="button"
-            class="cmd-close-btn mono"
-            id="command-palette-close"
-          >
+          <button type="button" class="cmd-close-btn mono" id="command-palette-close">
             ESC
           </button>
         </div>
-        <div class="cmd-list-container" id="command-palette-list">
-          <!-- Populated dynamically by commandPalette.js -->
-        </div>
+        <div class="cmd-list-container" id="command-palette-list"></div>
         <div class="cmd-footer-bar">
           <div class="cmd-footer-hints">
-            <span
-              ><span class="cmd-key-tag">↑↓</span>
-              <span id="cmd-hint-nav-label">Navigasi</span></span
-            >
-            <span
-              ><span class="cmd-key-tag">↵</span>
-              <span id="cmd-hint-sel-label">Pilih</span></span
-            >
-            <span
-              ><span class="cmd-key-tag">ESC</span>
-              <span id="cmd-hint-cls-label">Tutup</span></span
-            >
+            <span><span class="cmd-key-tag">↑↓</span> <span id="cmd-hint-nav-label" data-i18n="cmdHintNavigate">Navigasi</span></span>
+            <span><span class="cmd-key-tag">↵</span> <span id="cmd-hint-sel-label" data-i18n="cmdHintSelect">Pilih</span></span>
+            <span><span class="cmd-key-tag">ESC</span> <span id="cmd-hint-cls-label" data-i18n="cmdHintClose">Tutup</span></span>
           </div>
           <span class="mono" style="opacity: 0.6">PORTOFOLIO ENGINE</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- In-App Visual Portfolio Card Editor Modal -->
+    <div
+      class="editor-backdrop"
+      id="portfolio-editor-modal"
+      role="dialog"
+      aria-modal="true"
+      aria-label="Portfolio Card Manager"
+    >
+      <div class="editor-window">
+        <div class="editor-header">
+          <div>
+            <h3 class="editor-title" data-i18n="editorTitle">PENGELOLA KARTU PORTOFOLIO</h3>
+            <p class="editor-subtitle" data-i18n="editorSubtitle">
+              Tambah, ubah, atau atur urutan card tanpa menyentuh file kode.
+            </p>
+          </div>
+          <div class="editor-header-actions">
+            <span class="editor-local-badge" id="editor-local-badge" data-i18n="editorLocalBadge">
+              PERUBAHAN LOKAL AKTIF
+            </span>
+            <button type="button" class="cmd-close-btn mono" id="editor-close-btn">
+              ESC
+            </button>
+          </div>
+        </div>
+
+        <div class="editor-toolbar" id="editor-toolbar">
+          <div class="editor-toolbar-group">
+            <button type="button" class="editor-btn editor-btn-primary" id="editor-add-btn" data-i18n="editorAddNew">
+              + TAMBAH KARYA
+            </button>
+          </div>
+          <div class="editor-toolbar-group">
+            <button type="button" class="editor-btn" id="editor-export-btn" data-i18n="editorExportJson">
+              EXPORT JSON
+            </button>
+            <button type="button" class="editor-btn" id="editor-import-btn" data-i18n="editorImportJson">
+              IMPORT JSON
+            </button>
+            <input type="file" id="editor-import-file" accept=".json,application/json" hidden />
+            <button type="button" class="editor-btn editor-btn-danger" id="editor-reset-btn" data-i18n="editorResetDefault">
+              RESET DEFAULT
+            </button>
+          </div>
+        </div>
+
+        <div class="editor-body">
+          <div class="editor-list" id="editor-project-list"></div>
+
+          <form class="editor-form" id="editor-project-form">
+            <h4 class="editor-form-title" id="editor-form-title" data-i18n="editorFormAddTitle">
+              TAMBAH KARYA BARU
+            </h4>
+
+            <div class="editor-form-grid">
+              <div class="editor-field">
+                <label for="editor-title-id" data-i18n="editorLabelTitleId">JUDUL (INDONESIA)</label>
+                <input type="text" id="editor-title-id" required />
+              </div>
+              <div class="editor-field">
+                <label for="editor-title-en" data-i18n="editorLabelTitleEn">JUDUL (ENGLISH)</label>
+                <input type="text" id="editor-title-en" />
+              </div>
+
+              <div class="editor-field">
+                <label for="editor-cat-id" data-i18n="editorLabelCatId">KATEGORI (INDONESIA)</label>
+                <input type="text" id="editor-cat-id" required />
+              </div>
+              <div class="editor-field">
+                <label for="editor-cat-en" data-i18n="editorLabelCatEn">KATEGORI (ENGLISH)</label>
+                <input type="text" id="editor-cat-en" />
+              </div>
+
+              <div class="editor-field">
+                <label for="editor-year" data-i18n="editorLabelYear">TAHUN</label>
+                <input type="text" id="editor-year" required />
+              </div>
+              <div class="editor-field">
+                <label for="editor-link" data-i18n="editorLabelLink">TAUTAN PROYEK / REPO</label>
+                <input type="url" id="editor-link" required />
+              </div>
+
+              <div class="editor-field full">
+                <label for="editor-website" data-i18n="editorLabelWebsite">TAUTAN WEBSITE PROYEK (OPSIONAL)</label>
+                <input type="url" id="editor-website" placeholder="https://..." />
+              </div>
+
+              <div class="editor-field full">
+                <label for="editor-image" data-i18n="editorLabelImage">GAMBAR (URL / PATH ATAU UNGGAH)</label>
+                <div class="editor-image-row">
+                  <input type="text" id="editor-image" required />
+                  <button type="button" class="editor-btn" id="editor-image-upload-btn" data-i18n="editorUploadBtn">
+                    PILIH GAMBAR
+                  </button>
+                  <input type="file" id="editor-image-file" accept="image/*" hidden />
+                </div>
+                <img id="editor-image-preview" class="editor-image-preview" alt="Preview" />
+              </div>
+
+              <div class="editor-field">
+                <label for="editor-desc-id" data-i18n="editorLabelDescId">DESKRIPSI (INDONESIA)</label>
+                <textarea id="editor-desc-id" rows="3" required></textarea>
+              </div>
+              <div class="editor-field">
+                <label for="editor-desc-en" data-i18n="editorLabelDescEn">DESKRIPSI (ENGLISH)</label>
+                <textarea id="editor-desc-en" rows="3"></textarea>
+              </div>
+            </div>
+
+            <div class="editor-form-footer">
+              <button type="button" class="editor-btn" id="editor-cancel-btn" data-i18n="editorCancelBtn">
+                BATAL
+              </button>
+              <button type="submit" class="editor-btn editor-btn-primary" data-i18n="editorSaveBtn">
+                SIMPAN KARYA
+              </button>
+            </div>
+          </form>
         </div>
       </div>
     </div>
@@ -669,16 +662,16 @@
     <!-- Editorial Footer -->
     <footer id="footer-section">
       <div class="footer-container scroll-reveal">
-        <span class="footer-copy mono" id="footer-copy-text"
-          >© 2026 STUDIO DESAIN. HAK CIPTA DILINDUNGI SECARA LOKAL.</span
-        >
-        <span class="footer-meta mono" id="footer-time-indicator"
-          >JAKARTA / INDONESIA</span
-        >
+        <span class="footer-copy mono" id="footer-copy-text" data-i18n="footerCopy">
+          © 2026 STUDIO DESAIN. HAK CIPTA DILINDUNGI SECARA LOKAL.
+        </span>
+        <span class="footer-meta mono" id="footer-time-indicator" data-i18n="footerTime">
+          JAKARTA / INDONESIA
+        </span>
       </div>
     </footer>
 
-    <!-- Vanilla Javascript Module Entrypoint -->
-    <script type="module" src="/src/script.js"></script>
+    <!-- Modular JavaScript Entrypoint -->
+    <script type="module" src="/src/main.js"></script>
   </body>
 </html>

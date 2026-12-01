@@ -1,0 +1,98 @@
+[
+  {
+    "id": "finance-dashboard",
+    "year": "2026",
+    "image": "/images/Picture1.png",
+    "link": "https://github.com/mnaufalq1/money_dashboard",
+    "website": "https://dompetku-management.netlify.app",
+    "title": {
+      "id": "MANAJEMEN KEUANGAN PERSONAL",
+      "en": "PERSONAL FINANCE MANAGEMENT"
+    },
+    "category": {
+      "id": "Digital / Aplikasi",
+      "en": "Digital / Application"
+    },
+    "description": {
+      "id": "Aplikasi berbasis web yang dirancang sederhana untuk membantu individu dalam mengelola keuangan pribadi.",
+      "en": "A streamlined web application designed to help individuals track, organize, and manage personal expenses and financial habits."
+    }
+  },
+  {
+    "id": "video-converter",
+    "year": "2026",
+    "image": "/images/Picture2.jpg",
+    "link": "https://github.com/mnaufalq1/converter-video-apps",
+    "website": "https://frameshiftconverter.vercel.app",
+    "title": {
+      "id": "KONVERTER VIDEO",
+      "en": "VIDEO CONVERTER APPS"
+    },
+    "category": {
+      "id": "Digital / Aplikasi",
+      "en": "Digital / Application"
+    },
+    "description": {
+      "id": "Aplikasi berbasis web yang dirancang sederhana untuk membantu individu dalam mengonversi video ke format lain.",
+      "en": "A web apps designed to help individuals convert videos to other formats with a clean and user-friendly interface."
+    }
+  },
+  {
+    "id": "weather-apps",
+    "year": "2026",
+    "image": "/images/Picture3.png",
+    "link": "https://github.com/mnaufalq1/mini-weather-app",
+    "website": "https://mini-weather-app-xi.vercel.app",
+    "title": {
+      "id": "WEATHER APPS",
+      "en": "WEATHER APPS"
+    },
+    "category": {
+      "id": "Digital / UI UX",
+      "en": "Digital / UI UX"
+    },
+    "description": {
+      "id": "Aplikasi berbasis web yang dirancang sederhana untuk membantu individu mengecek cuaca di kota tertentu dengan antarmuka yang bersih dan fitur yang kompleks.",
+      "en": "A web apps designed to help individuals check the weather in a specific city with a clean interface and complex feature."
+    }
+  },
+  {
+    "id": "linknest-bookmark",
+    "year": "2026",
+    "image": "/images/Picture4.png",
+    "link": "https://github.com/mnaufalq1/linknest-bookmark-manager",
+    "website": "https://linknest-bookmark-manager.vercel.app",
+    "title": {
+      "id": "LINKNEST: MANAJEMEN BOOKMARK",
+      "en": "LINKNEST: BOOKMARK MANAGER"
+    },
+    "category": {
+      "id": "Digital / UI UX",
+      "en": "Digital / UI UX"
+    },
+    "description": {
+      "id": "Sebuah aplikasi berbasis web yang dirancang sederhana untuk membantu individu melacak, mengatur, dan mengelola bookmark dengan antarmuka yang bersih dan fitur yang kompleks.",
+      "en": "A streamline web application designed to help individuals track, organize, and manage their bookmarks with a clean interface and complex feature."
+    }
+  },
+  {
+    "id": "invoger-invoice",
+    "year": "2026",
+    "image": "/images/Picture5.png",
+    "link": "https://github.com/mnaufalq1/invoger-invoice-manager",
+    "website": "https://invoger-invoice-manager.vercel.app",
+    "title": {
+      "id": "INVOGER INVOICE MANAGER",
+      "en": "INVOGER INVOICE MANAGER"
+    },
+    "category": {
+      "id": "Digital / Aplikasi",
+      "en": "Digital / Application"
+    },
+    "description": {
+      "id": "Sebuah aplikasi berbasis web yang dirancang sederhana untuk membantu mengatur, dan mengelola invoice pembelian dengan sistem yang tersusun jelas dan fitur yang membantu.",
+      "en": "A web-based application designed simply to help organize and manage purchase invoices with a clearly structured system and helpful features."
+    }
+  }
+]
+
