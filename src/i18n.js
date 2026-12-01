@@ -8,6 +8,7 @@ import pictureFinance from "./assets/images/Picture1.png";
 import pictureConverter from "./assets/images/Picture2.jpg";
 import pictureWeather from "./assets/images/Picture3.png";
 import pictureLinknest from "./assets/images/Picture4.png";
+import pictureInvoger from "./assets/images/Picture5.png";
 
 export const I18N_DATA = {
   id: {
@@ -91,6 +92,15 @@ export const I18N_DATA = {
         description: "Sebuah aplikasi berbasis web yang dirancang sederhana untuk membantu individu melacak, mengatur, dan mengelola bookmark dengan antarmuka yang bersih dan fitur yang kompleks.",
         image: pictureLinknest,
         link: "https://github.com/mnaufalq1/linknest-bookmark-manager",
+        year: "2026"
+      },
+      {
+        id: 5,
+        title: "INVOGER INVOICE MANAGER",
+        category: "Digital / Aplikasi",
+        description: "Sebuah aplikasi berbasis web yang dirancang sederhana untuk membantu mengatur, dan mengelola invoice pembelian dengan sistem yang tersusun jelas dan fitur yang membantu.",
+        image: pictureInvoger,
+        link: "https://github.com/mnaufalq1/invoger-invoice-manager",
         year: "2026"
       },
     ],
@@ -227,6 +237,15 @@ export const I18N_DATA = {
         link: "https://github.com/mnaufalq1/linknest-bookmark-manager",
         year: "2026"
       },
+      {
+        id: 5,
+        title: "INVOGER INVOICE MANAGER",
+        category: "Digital / Application",
+        description: "A web-based application designed simply to help organize and manage purchase invoices with a clearly structured system and helpful features.",
+        image: pictureInvoger,
+        link: "https://github.com/mnaufalq1/invoger-invoice-manager",
+        year: "2026",
+      }
     ],
 
     // Contact Section
